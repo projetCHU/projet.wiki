@@ -1,9 +1,9 @@
 # Générer la clef SSH
 
 Dans un premier temps, vérifier que vous n'avez pas dejà généré une clef SSH en lancant la commande suivante dans un terminal \: <br>
-`$ ls ~/.ssh/*.pub` <br><br>
+`ls ~/.ssh/*.pub` <br><br>
 Si vous avez un résultat, allez à la partie **Ajouter sa clef SSH sur github**, sinon générez une clef en entrant cette commande dans le terminal en remplacant `"your_email@mail.com"` par l'adresse email que vous utilisez sur git. \: <br>
-`$ ssh-keygen -t rsa -b 4096 -C "your_email@mail.com"` <br><br>
+`ssh-keygen -t rsa -b 4096 -C "your_email@mail.com"` <br><br>
 `$ Enter file in which to save the key (/home/etudiant/.ssh/id_rsa):` <br>
 Appuyez sur la touche "Entrée". <br><br>
 `$ Enter passphrase (empty for no passphrase):` <br>
