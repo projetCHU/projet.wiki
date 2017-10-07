@@ -13,6 +13,9 @@ Dans un premier temps, ouvrez votre terminal et cloner le repository git à l'en
 Déplacez vous dans le dossier du projet \: <br>
 `cd projet`<br><br>
 
+Installez toutes les dépendances \: <br>
+`php composer.phar update`
+
 Lancez le serveur web \: <br>
 `php bin/console server:start`<br><br>
 
